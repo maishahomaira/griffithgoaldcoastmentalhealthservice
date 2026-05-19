@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Self-Care & Wellbeing Tips | Griffith Gold Coast</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f6f8fb;
+      color: #1f2937;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #b30000, #7a0000);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    header::before {
+      content: "";
+      position: absolute;
+      width: 300px;
+      height: 300px;
+      background: rgba(255,255,255,0.08);
+      border-radius: 50%;
+      top: -120px;
+      left: -80px;
+      animation: float 7s ease-in-out infinite;
+    }
+    header::after {
+      content: "";
+      position: absolute;
+      width: 220px;
+      height: 220px;
+      background: rgba(255,255,255,0.06);
+      border-radius: 50%;
+      bottom: -80px;
+      right: -50px;
+      animation: float 9s ease-in-out infinite;
+    }
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(18px); }
+      100% { transform: translateY(0px); }
+    }
+    header h1 {
+      margin: 0 0 10px;
+      font-size: 32px;
+      position: relative;
+      z-index: 2;
+    }
+    header p {
+      margin: 0;
+      font-size: 17px;
+      position: relative;
+      z-index: 2;
+      max-width: 720px;
+      margin: auto;
+    }
+    nav {
+      background: #7a0000;
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 16px;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 7px 18px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: bold;
+      transition: background 0.2s;
+    }
+    nav a:hover, nav a.active {
+      background: rgba(255,255,255,0.2);
+    }
+    main {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 24px 16px 50px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px;
+      margin-top: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 22px;
+      padding: 24px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      border: 1px solid #e5e7eb;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 16px 38px rgba(0,0,0,0.12);
+    }
+    .card h2 {
+      margin-top: 0;
+      color: #8b0000;
+      font-size: 20px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .card .icon {
+      font-size: 24px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 0;
+    }
+    ul li {
+      margin-bottom: 6px;
+    }
+    .tip-list {
+      list-style: none;
+      padding: 0;
+    }
+    .tip-list li {
+      padding: 8px 0 8px 28px;
+      border-bottom: 1px solid #f3f4f6;
+      position: relative;
+    }
+    .tip-list li:last-child {
+      border-bottom: none;
+    }
+    .tip-list li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: #8b0000;
+      font-weight: bold;
+    }
+    .button {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 11px 16px;
+      border-radius: 999px;
+      background: #8b0000;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 14px;
+    }
+    .note {
+      background: #eef6ff;
+      border-left: 6px solid #2563eb;
+      padding: 16px 20px;
+      border-radius: 12px;
+      margin-top: 20px;
+    }
+    .note h2 {
+      margin-top: 0;
+      color: #1d4ed8;
+      font-size: 18px;
+    }
+    .section-title {
+      font-size: 22px;
+      font-weight: bold;
+      color: #1f2937;
+      margin: 32px 0 4px;
+      padding-bottom: 8px;
+      border-bottom: 3px solid #b30000;
+    }
+    .crisis-bar {
+      background: #fff5f5;
+      border-left: 8px solid #b30000;
+      border-radius: 14px;
+      padding: 18px 24px;
+      margin-top: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .crisis-bar p {
+      margin: 0;
+      font-weight: bold;
+      color: #7a0000;
+    }
+    footer {
+      text-align: center;
+      padding: 24px 16px;
+      font-size: 14px;
+      color: #4b5563;
+      background: #e5e7eb;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Self-Care &amp; Wellbeing Tips</h1>
+    <p>Practical strategies to support your mental health and daily wellbeing as a Griffith Gold Coast student.</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Support Services</a>
+    <a href="self-care.html" class="active">Self-Care Tips</a>
+  </nav>
+
+  <main>
+
+    <p class="section-title">Daily Wellbeing Habits</p>
+    <div class="grid">
+      <div class="card">
+        <h2><span class="icon">😴</span> Sleep</h2>
+        <ul class="tip-list">
+          <li>Aim for 7–9 hours each night</li>
+          <li>Keep a consistent sleep and wake time</li>
+          <li>Avoid screens for 30 minutes before bed</li>
+          <li>Keep your bedroom cool and dark</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2><span class="icon">🥗</span> Nutrition</h2>
+        <ul class="tip-list">
+          <li>Eat regular meals — skipping increases stress</li>
+          <li>Stay hydrated, especially in Gold Coast heat</li>
+          <li>Limit energy drinks and excess caffeine</li>
+          <li>Cook simple meals with friends to save money and connect</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2><span class="icon">🏃</span> Movement</h2>
+        <ul class="tip-list">
+          <li>Even a 20-minute walk can reduce anxiety</li>
+          <li>Use Griffith's free gym facilities on campus</li>
+          <li>Try a sport or recreational club on campus</li>
+          <li>Stretch or move between long study sessions</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2><span class="icon">🧘</span> Mindfulness</h2>
+        <ul class="tip-list">
+          <li>Try 5 minutes of slow, deep breathing</li>
+          <li>Use free apps like Smiling Mind or Headspace</li>
+          <li>Ground yourself: name 5 things you can see or feel</li>
+          <li>Take short breaks outside during study days</li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="section-title">Managing Study Stress</p>
+    <div class="grid">
+      <div class="card">
+        <h2><span class="icon">📅</span> Planning &amp; Routine</h2>
+        <ul class="tip-list">
+          <li>Use a weekly planner or calendar app</li>
+          <li>Break assignments into small, daily tasks</li>
+          <li>Protect time for rest — it's not wasted time</li>
+          <li>Review your timetable at the start of each week</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2><span class="icon">🙅</span> Avoid Burnout</h2>
+        <ul class="tip-list">
+          <li>Say no to overcommitting socially or at work</li>
+          <li>Recognise early signs: irritability, exhaustion, detachment</li>
+          <li>Take real rest, not just passive screen time</li>
+          <li>Talk to a counsellor before burnout becomes a crisis</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2><span class="icon">🤝</span> Social Connection</h2>
+        <ul class="tip-list">
+          <li>Join a club, team, or campus group</li>
+          <li>Schedule regular catch-ups with friends or family</li>
+          <li>Reach out when you're struggling — people want to help</li>
+          <li>Use the Asian Student Support Facebook group for community</li>
+        </ul>
+        <a class="button" href="https://www.facebook.com/share/g/18UQkKVq4Q/" target="_blank">Join Support Community</a>
+      </div>
+
+      <div class="card">
+        <h2><span class="icon">🌏</span> Adjusting to Australia</h2>
+        <ul class="tip-list">
+          <li>Cultural adjustment takes time — be patient with yourself</li>
+          <li>Homesickness is normal; schedule regular calls home</li>
+          <li>Explore Gold Coast — beaches, parks, and markets are free</li>
+          <li>Griffith's International Student Services can help with settling in</li>
+        </ul>
+        <a class="button" href="https://www.griffith.edu.au/international/studying-at-griffith/international-student-services" target="_blank">International Student Services</a>
+      </div>
+    </div>
+
+    <p class="section-title">Free Resources &amp; Apps</p>
+    <div class="card">
+      <ul>
+        <li><strong>Smiling Mind</strong> — free Australian mindfulness app for students</li>
+        <li><strong>Beyond Blue</strong> — mental health information, forums, and chat support</li>
+        <li><strong>MindSpot Clinic</strong> — free online mental health treatment program</li>
+        <li><strong>This Way Up</strong> — free online CBT-based courses for anxiety and depression</li>
+        <li><strong>ReachOut</strong> — mental health resources designed for young people</li>
+        <li><strong>Daylio / Bearable</strong> — mood tracking apps to understand your emotional patterns</li>
+      </ul>
+    </div>
+
+    <div class="note">
+      <h2>Remember</h2>
+      <p>Self-care is not selfish — it is what allows you to study, connect, and thrive. If self-care strategies are not enough, Griffith's professional counselling and wellbeing services are free and confidential for all enrolled students.</p>
+    </div>
+
+    <div class="crisis-bar">
+      <p>Need to talk to someone right now? Griffith Mental Wellbeing Support Line is available 24/7.</p>
+      <div>
+        <strong>Call:</strong> 1300 785 442 &nbsp;|&nbsp; <strong>Text:</strong> 0488 884 146
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    Information checked from official Griffith University pages. This student resource is not an official Griffith website.
+  </footer>
+</body>
+</html>

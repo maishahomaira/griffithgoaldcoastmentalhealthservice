@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Mental Health Support | Griffith Gold Coast</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f6f8fb;
+      color: #1f2937;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #b30000, #7a0000);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::before {
+      content: "";
+      position: absolute;
+      width: 300px;
+      height: 300px;
+      background: rgba(255,255,255,0.08);
+      border-radius: 50%;
+      top: -120px;
+      left: -80px;
+      animation: float 7s ease-in-out infinite;
+    }
+
+    header::after {
+      content: "";
+      position: absolute;
+      width: 220px;
+      height: 220px;
+      background: rgba(255,255,255,0.06);
+      border-radius: 50%;
+      bottom: -80px;
+      right: -50px;
+      animation: float 9s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(18px); }
+      100% { transform: translateY(0px); }
+    }
+    header h1 {
+      margin: 0 0 10px;
+      font-size: 32px;
+    }
+    header p {
+      margin: 0;
+      font-size: 17px;
+    }
+    main {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 24px 16px 50px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+      margin-top: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 22px;
+      padding: 24px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      border: 1px solid #e5e7eb;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 16px 38px rgba(0,0,0,0.12);
+    }
+    .card h2 {
+      margin-top: 0;
+      color: #8b0000;
+      font-size: 22px;
+    }
+    .urgent {
+      border-left: 8px solid #b30000;
+      background: #fff5f5;
+    }
+    .button {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 11px 16px;
+      border-radius: 999px;
+      background: #8b0000;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .button.secondary {
+      background: #374151;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    footer {
+      text-align: center;
+      padding: 24px 16px;
+      font-size: 14px;
+      color: #4b5563;
+      background: #e5e7eb;
+    }
+    .note {
+      background: #eef6ff;
+      border-left: 6px solid #2563eb;
+      padding: 16px;
+      border-radius: 12px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 style="position:relative; z-index:2;">Free Mental Health Support at Griffith University, Gold Coast</h1>
+    <p style="position:relative; z-index:2; max-width:720px; margin:auto;">Simple guide for Griffith Gold Coast students who need counselling, wellbeing support, urgent help, and a supportive student community.</p>
+  </header>
+
+  <nav style="background:#7a0000; display:flex; justify-content:center; gap:8px; padding:10px 16px; flex-wrap:wrap;">
+    <a href="index.html" style="color:white; text-decoration:none; padding:7px 18px; border-radius:999px; font-size:14px; font-weight:bold; background:rgba(255,255,255,0.2);">Support Services</a>
+    <a href="self-care.html" style="color:white; text-decoration:none; padding:7px 18px; border-radius:999px; font-size:14px; font-weight:bold;">Self-Care Tips</a>
+  </nav>
+
+  <main>
+    <section class="card urgent">
+      <h2>Need support right now?</h2>
+      <p><strong>Griffith Mental Wellbeing Support Line is available 24/7.</strong></p>
+      <p><strong>Call:</strong> 1300 785 442<br>
+      <strong>Text:</strong> 0488 884 146</p>
+      <p>If there is immediate danger or a life-threatening emergency, call <strong>000</strong>.</p>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>Free Counselling and Wellbeing</h2>
+        <p>Griffith offers confidential counselling and wellbeing support for students. This can help with stress, anxiety, homesickness, study pressure, relationship issues, grief, loneliness, cultural adjustment, and personal difficulties.</p>
+        <a class="button" href="https://www.griffith.edu.au/student-support/counselling" target="_blank">Open Griffith Counselling</a>
+      </div>
+
+      <div class="card">
+        <h2>Gold Coast Campus Contact</h2>
+        <p><strong>Phone:</strong> (07) 5552 8734</p>
+        <p><strong>Location:</strong> Level 1, Student Centre, G33, University Drive, Southport QLD 4215</p>
+        <p><strong>Hours:</strong> Monday to Friday, 8:30 am to 4:30 pm</p>
+        <a class="button" href="https://www.griffith.edu.au/student-support/health-service" target="_blank">Open Health Service Page</a>
+      </div>
+
+      <div class="card">
+        <h2>Student Wellbeing and Accessibility</h2>
+        <p>If mental health is affecting your studies, Griffith may support you with adjustments, accessibility support, and wellbeing guidance.</p>
+        <ul>
+          <li>Support during difficult periods</li>
+          <li>Accessibility and learning support</li>
+          <li>Guidance for managing study and wellbeing</li>
+        </ul>
+        <a class="button" href="https://www.griffith.edu.au/student-support/student-wellbeing-accessibility" target="_blank">Open Wellbeing Page</a>
+      </div>
+
+      <div class="card">
+        <h2>Other Crisis Contacts</h2>
+        <ul>
+          <li><strong>1300 MH Call:</strong> 1300 642 255</li>
+          <li><strong>Suicide Call Back Service:</strong> 1300 659 467</li>
+          <li><strong>Kids Helpline, up to age 25:</strong> 1800 551 800</li>
+          <li><strong>QLife LGBTIQ+ support:</strong> 1800 184 527</li>
+        </ul>
+        <a class="button secondary" href="https://www.griffith.edu.au/student-support/counselling/crisis-contacts" target="_blank">Open Crisis Contacts</a>
+      </div>
+    </section>
+
+    <section class="card">
+        <h2>Asian International Student Support Community</h2>
+        <p>Join the Facebook support community created for Asian international students at Griffith University Gold Coast to connect, share experiences, reduce isolation, and support each other through student life challenges.</p>
+        <a class="button" href="https://www.facebook.com/share/g/18UQkKVq4Q/" target="_blank">Join the Facebook Support Group</a>
+      </section>
+
+      <section class="note">
+      <h2>For international students</h2>
+      <p>You do not need to handle everything alone. If you are feeling isolated, overwhelmed, homesick, stressed about study, housing, money, family pressure, or adjusting to life in Australia, Griffith counselling and wellbeing services are available to support you.</p>
+    </section>
+  </main>
+
+  <footer>
+    Information checked from official Griffith University pages. This student resource is not an official Griffith website.
+  </footer>
+</body>
+</html>
